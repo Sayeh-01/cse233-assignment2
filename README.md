@@ -27,8 +27,6 @@ run make to build, run each program with ./name, run ldd simple_program to see t
 ```bash
 make
 
-make clean
-
 ./process_creation
 
 ./output_program
@@ -37,6 +35,7 @@ make clean
 
 ldd simple_program
 
+make clean
 ```
 ## Authors
 Youssef Islam ElSayeh
