@@ -1,0 +1,16 @@
+process_creation.c:uses fork() that copies the process that are already running and then turns it into 2 processes (parent and child) and each print in 
+line and has it's own PID.
+
+file1.c + file2.c:there is a method/funtion like sentence wrote in file1 -> hello() this hello is being called by from file2 and what make it possible is the gcc
+that links both together and make them one program.
+
+Changing file1.c:when changing a file it does not change until we recomplie (the text does not change/output) because the program is a file built
+early on and when we recompile it modify this file.
+
+simple_program.c:prints only one line and the ldd is to print the libraries used in the run.
+
+Makefile: it is a make file that make 3 promgrams in the same time and clean deletes them all.
+
+Linker: joins and connects different programs and libraries to make them into one program.
+
+Loader: put the programs/files/libraries into the memory to make it easy to run. 
